@@ -1,0 +1,13 @@
+[package]
+name = "dstat-lines"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aoi Koh"]
+license = "MIT"
+description = "Count added and removed lines between two text files"
+
+[lib]
+name = "dstat"
+path = "src/lib.rs"
+
+[dependencies]
