@@ -2,6 +2,8 @@ use std::fs;
 use std::io;
 use std::path::Path;
 
+pub mod report;
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct DiffStats {
     pub added: usize,
